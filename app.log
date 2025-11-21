@@ -1,0 +1,19 @@
+ * Serving Flask app 'app'
+ * Debug mode: on
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[33mPress CTRL+C to quit[0m
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 482-618-424
+127.0.0.1 - - [21/Nov/2025 22:10:33] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [21/Nov/2025 22:10:33] "[32mPOST /employees HTTP/1.1[0m" 302 -
+127.0.0.1 - - [21/Nov/2025 22:10:34] "[32mPOST /skills HTTP/1.1[0m" 302 -
+127.0.0.1 - - [21/Nov/2025 22:10:34] "[32mPOST /skills HTTP/1.1[0m" 302 -
+127.0.0.1 - - [21/Nov/2025 22:10:39] "[32mPOST /admin HTTP/1.1[0m" 302 -
+127.0.0.1 - - [21/Nov/2025 22:10:44] "GET /admin?employee_id=1 HTTP/1.1" 200 -
+127.0.0.1 - - [21/Nov/2025 22:10:44] "GET /admin?employee_id=1 HTTP/1.1" 200 -
+127.0.0.1 - - [21/Nov/2025 22:10:49] "[32mPOST /update_skill_level HTTP/1.1[0m" 302 -
+127.0.0.1 - - [21/Nov/2025 22:10:54] "GET /admin?employee_id=1 HTTP/1.1" 200 -
+127.0.0.1 - - [21/Nov/2025 22:10:59] "GET /admin?employee_id=1 HTTP/1.1" 200 -
+127.0.0.1 - - [21/Nov/2025 22:11:04] "GET /admin?employee_id=1 HTTP/1.1" 200 -

@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Employees</h2>
+<form method="POST" class="mb-4">
+    <div class="input-group">
+        <input type="text" name="name" class="form-control" placeholder="Employee Name" required>
+        <button type="submit" class="btn btn-primary">Add Employee</button>
+    </div>
+</form>
+
+<div class="card">
+    <div class="card-header">Employee List</div>
+    <ul class="list-group list-group-flush">
+        {% for employee in employees %}
+        <li class="list-group-item">{{ employee.name }}</li>
+        {% else %}
+        <li class="list-group-item">No employees found.</li>
+        {% endfor %}
+    </ul>
+</div>
+{% endblock %}
